@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Etna Coffee Café - The Menu</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                    "secondary-fixed": "#e5e2e1",
+                    "surface-dim": "#1a110e",
+                    "surface-container-highest": "#3e322e",
+                    "surface": "#1a110e",
+                    "inverse-primary": "#9d4316",
+                    "primary-container": "#dd7343",
+                    "on-primary-fixed": "#360f00",
+                    "error-container": "#93000a",
+                    "surface-variant": "#3e322e",
+                    "inverse-on-surface": "#392e2a",
+                    "on-secondary": "#313030",
+                    "on-primary-fixed-variant": "#7d2d00",
+                    "tertiary-fixed-dim": "#75d3ef",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-container": "#00829c",
+                    "on-primary": "#581d00",
+                    "surface-container-low": "#231916",
+                    "primary-fixed-dim": "#ffb597",
+                    "outline-variant": "#56423b",
+                    "secondary": "#c8c6c5",
+                    "tertiary-fixed": "#b2ebff",
+                    "on-error": "#690005",
+                    "tertiary": "#75d3ef",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "on-primary-container": "#4d1900",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "on-tertiary-container": "#000609",
+                    "on-tertiary": "#003642",
+                    "error": "#ffb4ab",
+                    "surface-tint": "#ffb597",
+                    "outline": "#a48b82",
+                    "on-secondary-container": "#bab8b7",
+                    "primary-fixed": "#ffdbcd",
+                    "on-surface-variant": "#dcc1b6",
+                    "background": "#1a110e",
+                    "surface-container": "#271d19",
+                    "on-tertiary-fixed": "#001f27",
+                    "primary": "#ffb597",
+                    "on-background": "#f2dfd8",
+                    "secondary-container": "#4a4949",
+                    "on-secondary-fixed-variant": "#474646",
+                    "surface-bright": "#423732",
+                    "surface-container-high": "#322823",
+                    "on-tertiary-fixed-variant": "#004e5e",
+                    "surface-container-lowest": "#150c09",
+                    "inverse-surface": "#f2dfd8",
+                    "on-surface": "#f2dfd8"
+              },
+              "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+              },
+              "spacing": {
+                    "gutter": "32px",
+                    "container-max": "1440px",
+                    "margin-desktop": "80px",
+                    "unit": "8px",
+                    "margin-mobile": "24px",
+                    "section-gap": "160px"
+              },
+              "fontFamily": {
+                    "display-lg": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"],
+                    "body-lg": ["Inter"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "display-xl": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "label-caps": ["Inter"]
+              },
+              "fontSize": {
+                    "display-lg": ["80px", { "lineHeight": "110%", "letterSpacing": "-0.03em", "fontWeight": "400" }],
+                    "headline-lg": ["48px", { "lineHeight": "120%", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                    "body-lg": ["18px", { "lineHeight": "160%", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                    "headline-lg-mobile": ["32px", { "lineHeight": "120%", "fontWeight": "400" }],
+                    "display-xl": ["128px", { "lineHeight": "110%", "letterSpacing": "-0.04em", "fontWeight": "400" }],
+                    "body-md": ["15px", { "lineHeight": "160%", "fontWeight": "400" }],
+                    "label-caps": ["12px", { "lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "600" }]
+              }
+        },
+          },
+        }
+    </script>
+<style>
+        .img-scale-hover:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-primary selection:text-on-primary">
+<nav class="fixed top-0 w-full z-50 backdrop-blur-md bg-surface/80 dark:bg-surface/80 transition-all duration-300">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-gutter w-full max-w-container-max mx-auto">
+<a class="font-display-lg text-headline-lg-mobile md:text-headline-lg tracking-tighter text-on-background dark:text-on-background uppercase hover:opacity-70 transition-opacity duration-300" href="/">
+            ETNA COFFEE
+        </a>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-caps text-label-caps text-on-surface dark:text-on-surface opacity-70 hover:opacity-100 hover:text-primary transition-all duration-300 uppercase" href="index.html">
+                Home
+            </a>
+<a class="font-label-caps text-label-caps text-on-surface dark:text-on-surface hover:text-primary transition-all duration-300 uppercase font-semibold text-primary" href="/menu">
+                The Menu
+            </a>
+<a class="font-label-caps text-label-caps text-on-surface dark:text-on-surface opacity-70 hover:opacity-100 hover:text-primary transition-all duration-300 uppercase" href="space.html">
+                The Space
+            </a>
+<a class="font-label-caps text-label-caps text-on-surface dark:text-on-surface opacity-70 hover:opacity-100 hover:text-primary transition-all duration-300 uppercase" href="about.html">
+                Our Story
+            </a>
+<a class="font-label-caps text-label-caps text-on-surface dark:text-on-surface opacity-70 hover:opacity-100 hover:text-primary transition-all duration-300 uppercase" href="/contact">
+                Contact
+            </a>
+</div>
+<a class="hidden md:inline-flex items-center justify-center font-label-caps text-label-caps bg-transparent border border-on-background text-on-background px-6 py-3 uppercase hover:bg-on-background hover:text-background transition-colors duration-300 rounded-none" href="/book">
+            Book a Table
+        </a>
+<button class="md:hidden text-on-background">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+
+<main class="pt-[140px] pb-section-gap">
+<header class="px-margin-desktop w-full max-w-container-max mx-auto mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-end">
+<div class="md:col-span-5 pb-gutter">
+<h1 class="font-display-xl text-display-xl text-on-background tracking-tighter">THE MENU</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-unit max-w-md">
+                    A curated selection of single-origin roasts and meticulously crafted provisions, designed for the discerning palate.
+                </p>
+</div>
+<div class="md:col-span-7 h-[614px] overflow-hidden group img-scale-hover">
+<img class="w-full h-full object-cover transition-transform duration-1000 ease-in-out grayscale-[20%] group-hover:grayscale-0" data-alt="A striking, ultra-high-resolution close-up of a dramatic pour-over coffee extraction in a dimly lit, high-end cafe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQZFABaBXqwMyTz0v_cCXc7fK9q8wE4hOch_d_z9yxFG-CelmYvHHdqlvrHHVHGhxT4ll1Uq28mMe1JBqrcuCAGQpVQZbrm_Ujok5MSwyseVxKvhe6CsSgiMYMIitfcctWznhfhe2q96kbFFXAUKt4iSK5bxoLUwJWZmn9mzwq2uno6w2c8Pw5OLiWkN_uXp9LUrHnKrkxrt1T6aZw_KsrkuItrV28xLFHrAAuGwaMMc6fUPXNoLnndA"/>
+</div>
+</div>
+</header>
+
+<section class="px-margin-desktop w-full max-w-container-max mx-auto mb-gutter sticky top-[100px] z-40 bg-background/95 backdrop-blur-sm py-unit border-b border-outline-variant">
+<div class="flex gap-gutter overflow-x-auto no-scrollbar">
+<button class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-2 whitespace-nowrap">ALL</button>
+<button class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors pb-2 whitespace-nowrap">COFFEE</button>
+<button class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors pb-2 whitespace-nowrap">NON COFFEE</button>
+<button class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors pb-2 whitespace-nowrap">FOOD</button>
+<button class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors pb-2 whitespace-nowrap">SPECIAL</button>
+</div>
+</section>
+
+<section class="px-margin-desktop w-full max-w-container-max mx-auto">
+<div class="mb-section-gap">
+<h2 class="font-display-lg text-display-lg text-on-background mb-gutter border-b border-outline-variant pb-unit">COFFEE</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<article class="md:col-span-7 group cursor-pointer">
+<div class="overflow-hidden h-[600px] bg-surface-container mb-6 img-scale-hover relative">
+<img class="w-full h-full object-cover transition-transform duration-1000 ease-in-out opacity-90 group-hover:opacity-100" data-alt="An atmospheric, overhead shot of a perfectly crafted flat white in a matte black ceramic cup." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCupSA-V0Yx2tKKwW5dyXUk8pXyYt7MUvl9a6gwpgm8Wcdq7SE2bwzzfjwZfPI9Qwyot_XDALzaLZ1h-2JAw4wgNJFgNPVSE2dZGlj49gZB68dwOrIGKPl_zY85O369DH6OiO-U0AWEdA6uXFw69OIR9MS3Lmyo7oXHVm1JkbvkR-1VDcuv7zzGZJUxxfFyFIsuGBX3IzTDHuDbWzKviPI26ipUF8FKFKn4uKo5VdShu75qx_NPIp5rPA"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-lg text-headline-lg text-on-background group-hover:text-primary transition-colors flex items-center gap-2">
+                                POUR OVER
+                                <span class="material-symbols-outlined opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 text-primary">arrow_forward</span>
+</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm mt-2">Single origin rotation. Ask our barista for today's profile. Brewed meticulously for clarity and distinct tasting notes.</p>
+</div>
+<span class="font-label-caps text-label-caps text-on-background mt-3">Rp 45.000</span>
+</div>
+</article>
+<div class="md:col-span-5 flex flex-col gap-12 justify-center">
+<article class="group cursor-pointer flex gap-6 items-center">
+<div class="w-32 h-32 overflow-hidden shrink-0 img-scale-hover bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-in-out opacity-80 group-hover:opacity-100" data-alt="A macro, cinematic shot of espresso dripping from a naked portafilter." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAc2kqzA0TgAzlk66f4K2FnjUCcD3ISxIz-gKJKeeVpdwUoWgRXEwvq_DsY30moU4lTJMXrOhfO8gaQ4bc-tMr9ESU3U_T2DxjICX1rrWz2St680byYgSyij9f8jZh5qIM4CFVd0UPtxy443CL3wa1pn6l_4Tr7FjKSiuXUqinNLjnI8IUzzV7d0_gRA7mJfhzY-X6871jXTkvMcrD05NcpAqglLUhnOWnAlKhMowXgnuDI0_2kXXiCNQ"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-body-lg text-body-lg text-on-background group-hover:text-primary transition-colors">ESPRESSO</h3>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Rp 28.000</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Our signature house blend, yielding a syrupy body with notes of dark chocolate and black cherry.</p>
+</div>
+</article>
+<article class="group cursor-pointer flex gap-6 items-center border-t border-outline-variant pt-12">
+<div class="w-32 h-32 overflow-hidden shrink-0 img-scale-hover bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-in-out opacity-80 group-hover:opacity-100" data-alt="A minimalist photograph of an iced black coffee in a tall, elegant highball glass." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAB_oJFt_LPf3VU4lfgN6G_Yud6CAcaZusEEt78ORGhL9Vo_srzp5Oxuf8qnjJVABbeMK4vmfcRGip5zsaoXTmiGUhGDgK0mQMOLJjloo9pXSdZtmtO7qvAPP43G8Zu1x0Pav11OCISqYIzNznOrDtj5rPgo9D7tXvjDrS7q_UdIx4FzDmizvWj-EAgryzzRWkXRs3WgA19TRPTasrx84KO6A4WKCJBH-KV5HcYV2B5vBijcArotP25OQ"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-body-lg text-body-lg text-on-background group-hover:text-primary transition-colors">COLD BREW</h3>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Rp 35.000</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Steeped for 24 hours. Exceptionally smooth, low acidity, featuring subtle notes of molasses.</p>
+</div>
+</article>
+<article class="group cursor-pointer flex gap-6 items-center border-t border-outline-variant pt-12">
+<div class="w-32 h-32 overflow-hidden shrink-0 img-scale-hover bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-in-out opacity-80 group-hover:opacity-100" data-alt="A moody, top-down view of a cortado in a small faceted glass." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDArbDsiZuoAt2yTvFKv_936uKE9LPNbtr8_77U26aPvm0zmO4lHOn5SHhslXQyR7PiJ64cr8SBCVC3wJS73-_cojaFxhrWABXmlK0_B8scZmsu6LWQEYAtlb90GXPnTiF90nL2lf2Jm-olkQj51SV2JR9H3pN3IcQG2N8FuAI5zfjRngB-Bbbf0UEKxjhIlNhnF4SjoeMwINACPxXNXzPVsymRmnP4-y1VkWn_F-m8egRGiwRfVe2iPA"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-body-lg text-body-lg text-on-background group-hover:text-primary transition-colors">CORTADO</h3>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Rp 32.000</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Equal parts espresso and steamed milk. A robust, balanced texture.</p>
+</div>
+</article>
+</div>
+</div>
+</div>
+
+<div class="mb-section-gap">
+<h2 class="font-display-lg text-display-lg text-on-background mb-gutter border-b border-outline-variant pb-unit text-right">FOOD</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-5 flex flex-col gap-12 justify-center order-2 md:order-1">
+<article class="group cursor-pointer flex gap-6 items-center">
+<div class="flex-grow text-right">
+<div class="flex justify-between items-baseline mb-1 flex-row-reverse">
+<h3 class="font-body-lg text-body-lg text-on-background group-hover:text-primary transition-colors">ALMOND CROISSANT</h3>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Rp 40.000</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Twice-baked, filled with rich frangipane and topped with toasted flaked almonds. Flaky and decadent.</p>
+</div>
+<div class="w-32 h-32 overflow-hidden shrink-0 img-scale-hover bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-in-out opacity-80 group-hover:opacity-100" data-alt="A macro shot of a golden, flaky almond croissant resting on a dark slate board." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6xHq3_7W3vRosVvXfPIk61WCwQVPHINirWR0xRPWJarVFlW215vnbBr4eQRxDPGJwHxqr5z33ziCoTrMrIOp8F4LPNdk0hSklvvm_nI38bvD5wUN0JvKEXHz0TDh6Tgz-KSqPYzYeKo-oAu4zcjn8EtucajDpDvtpZ39ZQTnFn5vDTKmnwxPqk93mnCxhq8cbHw2LY-z2ziEn_lOkVT3S5Lw1zTbqQmD_C5yRjNZhynGyJnqy3VoyJg"/>
+</div>
+</article>
+<article class="group cursor-pointer flex gap-6 items-center border-t border-outline-variant pt-12">
+<div class="flex-grow text-right">
+<div class="flex justify-between items-baseline mb-1 flex-row-reverse">
+<h3 class="font-body-lg text-body-lg text-on-background group-hover:text-primary transition-colors">BURRATA TARTINE</h3>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Rp 75.000</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Fresh burrata, blistered cherry tomatoes, micro-basil, and a balsamic glaze on charred sourdough.</p>
+</div>
+<div class="w-32 h-32 overflow-hidden shrink-0 img-scale-hover bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-in-out opacity-80 group-hover:opacity-100" data-alt="A low-angle, cinematic photograph of a sophisticated burrata tartine on a dark ceramic plate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPGxqMXOdgi4Xb0uLNaNU6DePFVa-Gj2NFpvhOv2xDVuXt_ATkgWAadIhIVATZIkDTDfN43xWbUUgs2H4Lwd-DXqNONCr3DhUHbIp_2ynBtmjFbDi5hs8KB3NDimJ1GLlQERBXHlINE12g0VvU0R2A-UPgyHp1hVePtt75jGIs-rOJyxbG-jAVXoTlQ8Jmu_VpPfa1cLd5SfjSKZhmUlQ4LgzHhikZ-Sdjx8LfeyJp2fw5dX9O-cRcqw"/>
+</div>
+</article>
+</div>
+<article class="md:col-span-7 group cursor-pointer order-1 md:order-2">
+<div class="overflow-hidden h-[600px] bg-surface-container mb-6 img-scale-hover relative">
+<img class="w-full h-full object-cover transition-transform duration-1000 ease-in-out opacity-90 group-hover:opacity-100" data-alt="A striking, editorial-style image of an elevated avocado toast on dark artisanal bread." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCn-BT8WjC9Q7Z9uNliJTvddUaUlH5BRxdEJOZngxvRBL9KuxVymr2AxP3jo7nYDIW4r0X4z8QQVa-yE58coI43MgIldpVyvtJLZNLikSdg3rypd2HPF2hnIp6-HLKNY5yEYumnl0N7NwirPtUktMVfHziBXPBnzwyC6UB07XdDg3RVoap7REjlxXp-pGQTjasQh2n3KGs6r950FcQpDS6sUzl2yaeNNegF5ejtEFp3qqiZxdyZAriTQw"/>
+</div>
+<div class="flex justify-between items-start flex-row-reverse text-right">
+<div>
+<h3 class="font-headline-lg text-headline-lg text-on-background group-hover:text-primary transition-colors flex items-center justify-end gap-2 flex-row-reverse">
+                                AVOCADO SMASH
+                                <span class="material-symbols-outlined opacity-0 translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 text-primary">arrow_back</span>
+</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm mt-2 ml-auto">Smashed Hass avocado, pickled shallots, Togarashi, and cold-pressed olive oil on toasted seeded rye.</p>
+</div>
+<span class="font-label-caps text-label-caps text-on-background mt-3">Rp 65.000</span>
+</div>
+</article>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="w-full py-section-gap bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant">
+<div class="flex flex-col items-center w-full px-margin-desktop gap-gutter">
+<div class="font-display-xl text-display-lg text-on-surface dark:text-on-surface opacity-10 uppercase tracking-tighter mb-8 text-center pointer-events-none select-none">
+            ETNA COFFEE
+        </div>
+<div class="flex flex-wrap justify-center gap-6 md:gap-12 mb-8">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300" href="/">Home</a>
+<a class="font-body-md text-body-md text-primary dark:text-primary hover:text-primary transition-colors duration-300" href="/menu">Menu</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300" href="/experience">Experience</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300" href="/reviews">Reviews</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300" href="/locations">Locations</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300" href="/careers">Careers</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300" href="/privacy">Privacy</a>
+</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant opacity-50 uppercase text-center">
+            © 2026 ETNA COFFEE. ALL RIGHTS RESERVED.
+        </p>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Etna Coffee - Etna Coffee Café</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed": "#e5e2e1",
+                    "surface-dim": "#1a110e",
+                    "surface-container-highest": "#3e322e",
+                    "surface": "#1a110e",
+                    "inverse-primary": "#9d4316",
+                    "primary-container": "#dd7343",
+                    "on-primary-fixed": "#360f00",
+                    "error-container": "#93000a",
+                    "surface-variant": "#3e322e",
+                    "inverse-on-surface": "#392e2a",
+                    "on-secondary": "#313030",
+                    "on-primary-fixed-variant": "#7d2d00",
+                    "tertiary-fixed-dim": "#75d3ef",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-container": "#00829c",
+                    "on-primary": "#581d00",
+                    "surface-container-low": "#231916",
+                    "primary-fixed-dim": "#ffb597",
+                    "outline-variant": "#56423b",
+                    "secondary": "#c8c6c5",
+                    "tertiary-fixed": "#b2ebff",
+                    "on-error": "#690005",
+                    "tertiary": "#75d3ef",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "on-primary-container": "#4d1900",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "on-tertiary-container": "#000609",
+                    "on-tertiary": "#003642",
+                    "error": "#ffb4ab",
+                    "surface-tint": "#ffb597",
+                    "outline": "#a48b82",
+                    "on-secondary-container": "#bab8b7",
+                    "primary-fixed": "#ffdbcd",
+                    "on-surface-variant": "#dcc1b6",
+                    "background": "#1a110e",
+                    "surface-container": "#271d19",
+                    "on-tertiary-fixed": "#001f27",
+                    "primary": "#ffb597",
+                    "on-background": "#f2dfd8",
+                    "secondary-container": "#4a4949",
+                    "on-secondary-fixed-variant": "#474646",
+                    "surface-bright": "#423732",
+                    "surface-container-high": "#322823",
+                    "on-tertiary-fixed-variant": "#004e5e",
+                    "surface-container-lowest": "#150c09",
+                    "inverse-surface": "#f2dfd8",
+                    "on-surface": "#f2dfd8"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "32px",
+                    "container-max": "1440px",
+                    "margin-desktop": "80px",
+                    "unit": "8px",
+                    "margin-mobile": "24px",
+                    "section-gap": "160px"
+            },
+            "fontFamily": {
+                    "display-lg": [
+                            "Playfair Display"
+                    ],
+                    "headline-lg": [
+                            "Playfair Display"
+                    ],
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "headline-lg-mobile": [
+                            "Playfair Display"
+                    ],
+                    "display-xl": [
+                            "Playfair Display"
+                    ],
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "label-caps": [
+                            "Inter"
+                    ]
+            },
+            "fontSize": {
+                    "display-lg": [
+                            "80px",
+                            {
+                                    "lineHeight": "110%",
+                                    "letterSpacing": "-0.03em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "120%",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "160%",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "32px",
+                            {
+                                    "lineHeight": "120%",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display-xl": [
+                            "128px",
+                            {
+                                    "lineHeight": "110%",
+                                    "letterSpacing": "-0.04em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-md": [
+                            "15px",
+                            {
+                                    "lineHeight": "160%",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-caps": [
+                            "12px",
+                            {
+                                    "lineHeight": "100%",
+                                    "letterSpacing": "0.1em",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Custom scrollbar for a darker aesthetic */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a110e; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3e322e; 
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #56423b; 
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen selection:bg-primary selection:text-on-primary font-body-md overflow-x-hidden">
+<nav class="fixed top-0 w-full z-50 backdrop-blur-md bg-surface/80 dark:bg-surface/80 text-on-background dark:text-on-background">
+<div class="flex justify-between items-center px-margin-desktop py-gutter w-full max-w-container-max mx-auto md:px-margin-desktop px-margin-mobile">
+<a class="font-display-lg text-headline-lg tracking-tighter text-on-background dark:text-on-background headline-lg-mobile md:text-headline-lg scale-95 duration-200 ease-in-out uppercase" href="/">
+                ETNA COFFEE
+            </a>
+<div class="hidden md:flex items-center gap-8 font-label-caps text-label-caps">
+<a class="text-on-surface dark:text-on-surface opacity-70 hover:opacity-100 hover:text-primary transition-all duration-300 scale-95 duration-200 ease-in-out uppercase" href="index.html">Home</a>
+<a class="text-on-surface dark:text-on-surface opacity-70 hover:opacity-100 hover:text-primary transition-all duration-300 scale-95 duration-200 ease-in-out uppercase" href="menu.html">The Menu</a>
+<a class="text-on-surface dark:text-on-surface opacity-70 hover:opacity-100 hover:text-primary transition-all duration-300 scale-95 duration-200 ease-in-out uppercase" href="space.html">The Space</a>
+<a class="text-primary dark:text-primary font-bold border-b-2 border-primary pb-1 hover:opacity-100 hover:text-primary transition-all duration-300 scale-95 duration-200 ease-in-out uppercase" href="/story">Our Story</a>
+<a class="text-on-surface dark:text-on-surface opacity-70 hover:opacity-100 hover:text-primary transition-all duration-300 scale-95 duration-200 ease-in-out uppercase" href="/contact">Contact</a>
+</div>
+<div class="hidden md:block">
+<a class="font-label-caps text-label-caps bg-transparent border border-on-background text-on-background px-6 py-3 uppercase tracking-wider hover:bg-on-background hover:text-background transition-colors duration-300 rounded-none inline-flex items-center justify-center" href="/book">
+                    Book a Table
+                </a>
+</div>
+<button class="md:hidden text-on-background flex items-center">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<section class="relative h-screen w-full flex flex-col justify-end pb-section-gap px-margin-mobile md:px-margin-desktop pt-[120px]">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-60" data-alt="A cinematic, wide-angle shot of a moody, upscale coffee shop interior." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJ46xElZ3Z3kRLOUQ5Dc1nd4M91fhCkh8Y4P5yEWV4Idfsw4kR0B-W9IRywmZsXFTZxLGQMPs_kIN4-k9xWl0XS__Gz9HFwuQLfPmZCtpg31r4yqX9WdEZF4LzjBtNzGHbtbF_LR2taZrbftJuA4rx3skD3dGCL2JdUdLWNdBiFxIS62XUEgLKQn2uV7POIZn-CyFDtnx0GHxw9pY4a_TH8WzXtdHlwRW4JywdECKrQaZoW_a0X6UrOg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto w-full fade-in-up">
+<p class="font-label-caps text-label-caps text-primary mb-6 uppercase tracking-[0.15em]">OUR STORY</p>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-background max-w-4xl leading-tight">
+                    A place built around coffee, <span class="italic font-light">culture & connection.</span>
+</h1>
+</div>
+</section>
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 md:col-start-1 fade-in-up">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-8 text-on-background">More than just a caffeine fix.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+                        Etna Coffee was conceived as a sanctuary from the sterile, overly bright spaces that dominate the modern coffee landscape. We wanted to create an environment that felt intimate, slightly secretive, and undeniably premium.
+                    </p>
+<p class="font-body-md text-body-md text-outline">
+                        Our approach to coffee is obsessive. We source beans globally but roast them locally, ensuring every cup reflects a deep commitment to the craft. But the coffee is only half the story; the space itself is designed to foster deep conversations and quiet reflection.
+                    </p>
+</div>
+<div class="md:col-span-6 md:col-start-7 mt-12 md:mt-0 fade-in-up" style="transition-delay: 200ms;">
+<div class="relative aspect-[4/5] w-full bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A close-up, highly detailed shot of a barista's hands carefully pouring latte art into a dark ceramic cup." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpDlPZMOOVbXHSI_KN9_TGqKqId2GYTwwX1Ww83tvzTLsppLcxXS-PQofXezarNkejWzWSyeleqF99iwQ_TE8g8aOZM9ZO4MfgaZv4N3hrndnndlANblApk2EilVW85dnIms3Xeh6a6HHL2r61v5VjlQWGlXF7_JlwfqN1TlBKiWgqozVMLb8uXAenrvYitY8Ri7q4Vexl13crx0zVbVCf-EIGp5-b9BVHVZarKRSGrecvJoeLKUX7ug"/>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest w-full py-section-gap border-t border-outline-variant flex flex-col items-center px-margin-desktop gap-gutter md:px-margin-desktop px-margin-mobile">
+<div class="font-display-xl text-display-lg text-on-surface dark:text-on-surface opacity-10 md:text-display-xl text-headline-lg-mobile mb-12 uppercase tracking-tighter select-none pointer-events-none">
+                ETNA COFFEE
+            </div>
+<div class="flex flex-wrap justify-center gap-6 md:gap-12 mb-8 font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant">
+<a class="hover:text-primary transition-colors duration-300" href="/">Home</a>
+<a class="hover:text-primary transition-colors duration-300" href="/menu">Menu</a>
+<a class="hover:text-primary transition-colors duration-300" href="/experience">Experience</a>
+<a class="hover:text-primary transition-colors duration-300" href="/reviews">Reviews</a>
+<a class="hover:text-primary transition-colors duration-300" href="/locations">Locations</a>
+<a class="hover:text-primary transition-colors duration-300" href="/careers">Careers</a>
+<a class="hover:text-primary transition-colors duration-300" href="/privacy">Privacy</a>
+</div>
+<div class="font-label-caps text-label-caps text-outline mt-8 uppercase tracking-widest text-center opacity-50">
+                © 2026 ETNA COFFEE. ALL RIGHTS RESERVED.
+            </div>
+</div>
+</footer>
+</main>
+<script>
+        // Simple Intersection Observer for scroll animations
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            document.querySelectorAll('.fade-in-up').forEach((element) => {
+                observer.observe(element);
+            });
+        });
+    </script>
+</body></html>

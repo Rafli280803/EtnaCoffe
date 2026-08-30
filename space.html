@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Etna Coffee - The Space</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@400&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#e5e2e1",
+                        "surface-dim": "#1a110e",
+                        "surface-container-highest": "#3e322e",
+                        "surface": "#1a110e",
+                        "inverse-primary": "#9d4316",
+                        "primary-container": "#dd7343",
+                        "on-primary-fixed": "#360f00",
+                        "error-container": "#93000a",
+                        "surface-variant": "#3e322e",
+                        "inverse-on-surface": "#392e2a",
+                        "on-secondary": "#313030",
+                        "on-primary-fixed-variant": "#7d2d00",
+                        "tertiary-fixed-dim": "#75d3ef",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-container": "#00829c",
+                        "on-primary": "#581d00",
+                        "surface-container-low": "#231916",
+                        "primary-fixed-dim": "#ffb597",
+                        "outline-variant": "#56423b",
+                        "secondary": "#c8c6c5",
+                        "tertiary-fixed": "#b2ebff",
+                        "on-error": "#690005",
+                        "tertiary": "#75d3ef",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "on-primary-container": "#4d1900",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "on-tertiary-container": "#000609",
+                        "on-tertiary": "#003642",
+                        "error": "#ffb4ab",
+                        "surface-tint": "#ffb597",
+                        "outline": "#a48b82",
+                        "on-secondary-container": "#bab8b7",
+                        "primary-fixed": "#ffdbcd",
+                        "on-surface-variant": "#dcc1b6",
+                        "background": "#1a110e",
+                        "surface-container": "#271d19",
+                        "on-tertiary-fixed": "#001f27",
+                        "primary": "#ffb597",
+                        "on-background": "#f2dfd8",
+                        "secondary-container": "#4a4949",
+                        "on-secondary-fixed-variant": "#474646",
+                        "surface-bright": "#423732",
+                        "surface-container-high": "#322823",
+                        "on-tertiary-fixed-variant": "#004e5e",
+                        "surface-container-lowest": "#150c09",
+                        "inverse-surface": "#f2dfd8",
+                        "on-surface": "#f2dfd8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "32px",
+                        "container-max": "1440px",
+                        "margin-desktop": "80px",
+                        "unit": "8px",
+                        "margin-mobile": "24px",
+                        "section-gap": "160px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "display-xl": ["Playfair Display"],
+                        "body-md": ["Inter"],
+                        "label-caps": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["80px", { "lineHeight": "110%", "letterSpacing": "-0.03em", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "120%", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "160%", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "120%", "fontWeight": "400" }],
+                        "display-xl": ["128px", { "lineHeight": "110%", "letterSpacing": "-0.04em", "fontWeight": "400" }],
+                        "body-md": ["15px", { "lineHeight": "160%", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+        .gallery-item {
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+        }
+        .gallery-item img {
+            transition: transform 0.7s ease;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(10, 10, 10, 0.4);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        .gallery-index {
+            font-family: theme('fontFamily.label-caps');
+            font-size: theme('fontSize.label-caps');
+            color: theme('colors.on-background');
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.5s ease 0.1s;
+        }
+        .gallery-item:hover .gallery-index {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        #lightbox {
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease;
+        }
+        #lightbox.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        
+        /* Masonry base layout */
+        .masonry-grid {
+            column-count: 1;
+            column-gap: theme('spacing.gutter');
+        }
+        @media (min-width: 768px) {
+            .masonry-grid { column-count: 2; }
+        }
+        @media (min-width: 1024px) {
+            .masonry-grid { column-count: 3; }
+        }
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: theme('spacing.gutter');
+        }
+    </style>
+</head>
+<body class="antialiased font-body-md text-body-md">
+<nav class="fixed top-0 w-full z-50 backdrop-blur-md bg-surface/80 dark:bg-surface/80">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-gutter w-full max-w-container-max mx-auto">
+<a class="font-display-lg text-headline-lg-mobile md:text-headline-lg tracking-tighter text-on-background dark:text-on-background hover:opacity-100 hover:text-primary transition-all duration-300 scale-95 duration-200 ease-in-out" href="/">ETNA COFFEE</a>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface dark:text-on-surface opacity-70 font-label-caps text-label-caps hover:opacity-100 hover:text-primary transition-all duration-300 uppercase" href="index.html">Home</a>
+<a class="text-on-surface dark:text-on-surface opacity-70 font-label-caps text-label-caps hover:opacity-100 hover:text-primary transition-all duration-300 uppercase" href="menu.html">The Menu</a>
+<a class="text-primary dark:text-primary font-bold border-b-2 border-primary pb-1 font-label-caps text-label-caps hover:opacity-100 hover:text-primary transition-all duration-300 uppercase" href="/space">The Space</a>
+<a class="text-on-surface dark:text-on-surface opacity-70 font-label-caps text-label-caps hover:opacity-100 hover:text-primary transition-all duration-300 uppercase" href="about.html">Our Story</a>
+<a class="text-on-surface dark:text-on-surface opacity-70 font-label-caps text-label-caps hover:opacity-100 hover:text-primary transition-all duration-300 uppercase" href="/contact">Contact</a>
+</div>
+<button class="font-label-caps text-label-caps bg-transparent border border-on-background text-on-background px-6 py-3 rounded-none uppercase hover:bg-on-background hover:text-background transition-colors duration-300">
+                Book a Table
+            </button>
+</div>
+</nav>
+<header class="relative w-full h-screen flex flex-col items-center justify-center">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="A dark, cinematic wide shot of an upscale urban café interior. High contrast monochromatic styling with deep blacks and rich shadows. Minimalist architectural lines, warm dim pendant lighting casting small pools of light on sleek, brutalist concrete surfaces. Atmosphere is mysterious, quiet luxury, high-end editorial photography." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCbrzcGeYcEqX8r57vvXd4sXbtHdIRIzrPNWO8p7BlYH-09gsASpNrNPIiFACfJuvwyfuIiuxPd6_50l5Y_PuRtvbrl6sw8a5iVu8LSa_TO5kZNAz80O1ybe26E-Aur4mK8iIDuvwS0fP4YyAdj4KfEJQ66kFzdApA4lGjidTGGHyJ387KW2_st9ueTDUENSx8RVjcqdvAQuM6wvRskw1uGXzR2mWXege163WLs5i5nWWZ1s_1vsPx9TQ')"></div>
+<div class="absolute inset-0 bg-background/40"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile md:px-margin-desktop mt-20">
+<h1 class="font-display-lg text-display-lg text-on-background mb-6">The Space</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">A sanctuary of shadows and light, designed for quiet contemplation and exceptional coffee.</p>
+</div>
+</header>
+<main class="w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<div class="masonry-grid" id="gallery-grid">
+<div class="masonry-item gallery-item group" onclick="openLightbox(0)">
+<img class="w-full h-auto object-cover" data-alt="Close up of a brutalist concrete coffee counter in a dark cafe. A pristine ceramic black espresso cup sits alone on the surface. Cinematic side lighting emphasizes the texture of the concrete and the smooth matte finish of the cup. High contrast, minimalist editorial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9-CIsdj6H017X4ckSWpPWiZqLDIXTC3amEsafHwVPTvmA62QN6IycmXFYVIey-A73YwdPdQlgos937p8r31JB-AizrlZb1uz3d3vstM8qTaN0d_WuMIqPMy1GS-UXUcj7bfdwSoYj2JdQiSzP9jvz9FYWZu8IiUKAxQW3qMEANxhCcCUsXdizOtq7nPo2Y3Rd_XuHKAIp93DP8PZjtc1l9Pc-Q2-I45U8hDiZ2ETth0WJKGBUBaTE9Q"/>
+<div class="gallery-overlay">
+<span class="gallery-index">01</span>
+</div>
+</div>
+<div class="masonry-item gallery-item group" onclick="openLightbox(1)">
+<img class="w-full h-auto object-cover" data-alt="Wide shot looking down a narrow, dimly lit hallway in an upscale cafe. Walls are raw, dark material. At the end of the hall, a single warm, architectural light fixture creates an asymmetrical focal point. Negative space is dominant, conveying quiet luxury and mysterious atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBx-DDFfsaWrVYr8Scpha0vA86eEejzTF6qLV7WpAE8yG5xTMsgjnZKpx7mPv3n9UoOp8ZKP0h9sMjYXnaPhVVv7aYVWy9ekkhfHJljTelC5uFJg-TcT4ylLyeKsGVW_N3Y9r2mQA5UU_MAZQfWLYqEluRNZEaAv4KOmZ3dFkhnxMl3KKO3pnfO9qgn9-JSc18AiM5vkimkK6Qm4BB6Y7cXqsje3kKvt4dBTo5QO3BGdLotLWuzltXyeQ"/>
+<div class="gallery-overlay">
+<span class="gallery-index">02</span>
+</div>
+</div>
+<div class="masonry-item gallery-item group" onclick="openLightbox(2)">
+<img class="w-full h-auto object-cover" data-alt="Abstract detail shot of minimalist furniture in a dark room. A sleek, black metal chair casts a long, sharp shadow against a matte dark floor. Dramatic chiaroscuro lighting, monochromatic palette. Emphasizes stark architectural lines and high-end modern design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7KACc3S2lcjZjOujLqPKk56xOP0Et3I649k0VJBvli5hAToiCoJv34y6rZqPGHBbub-DSRjqqHqZuZvnGNoWBtKIFlXMaf8gkI-m_Qpt1Rsn-BunQnNsu-5hkIJDRKpgdaliKTroeD4WpNaCB1uak6jiYXDlbYfSRzUpvhQv4xvMu41QWNbAFw-F782oz5srHbdZCe5lfC_YZfJvvnvy6SdawGQCG81bQnOkoOr1sDOu4wVzqp_aW3A"/>
+<div class="gallery-overlay">
+<span class="gallery-index">03</span>
+</div>
+</div>
+<div class="masonry-item gallery-item group" onclick="openLightbox(3)">
+<img class="w-full h-auto object-cover" data-alt="Detail shot of hands pouring a slow, methodical pourover coffee. The scene is enveloped in deep shadows, with a single beam of light illuminating the steam rising from the dark ceramic dripper. Cinematic, quiet, focused, editorial photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUezQB9-GCTg2G9bNjYiOHF_QrCw36WLyLTx6ONGL-a5RDUK1m3QstlJy90atnEG7cuwO8eJwn8cODz7p8dBVTQ4GYT0BdsWFf1qBIaMdsF-cZTAhTYPfONzqiyRGLjGSQ3ILOJLb4CcVfjHaypiblMKm9UVV2R0OM39N6ir7SbWVymwIX1plLXibRhrKWpd32f_qQ7uPUwQj6l8RFJw4YEX85O4xSTF0uEZ600I0ZxgbJICKHA83TsQ"/>
+<div class="gallery-overlay">
+<span class="gallery-index">04</span>
+</div>
+</div>
+<div class="masonry-item gallery-item group" onclick="openLightbox(4)">
+<img class="w-full h-auto object-cover" data-alt="A solitary figure sitting in the corner of a dark, minimalist cafe, reading a book. The scene is shot from a distance to emphasize the vastness of the space and the quiet, introspective mood. Dimly lit with high-contrast pools of light, monochromatic dark tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0xr_iTd9quABpINdREQKgtEBaVwf3R8OjEph5nxg_1Vwj5DE5jmOY04kLFy8oEbacTd4x8CrlYk2dEb1F41n8q47C8PViB4_husvCiVI4HfzzJejHQsV4RRREBpnnRLeiactBxO8w0VkWD-W-jMSSQ9ZngMMySh1BbdzevsH6rEJIQQoXGIeQg6I7cr1bVEi90cxO9EPdLNQH2k8al6Mzzm0n8Vnknz-k0qL0D6KbBpdBVhX1DjXYfQ"/>
+<div class="gallery-overlay">
+<span class="gallery-index">05</span>
+</div>
+</div>
+</div>
+</main>
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest w-full py-section-gap border-t border-outline-variant flex flex-col items-center w-full px-margin-mobile md:px-margin-desktop gap-gutter">
+<h2 class="font-display-xl text-headline-lg-mobile md:text-display-lg text-on-surface dark:text-on-surface opacity-10 text-center">ETNA COFFEE</h2>
+<div class="flex flex-wrap justify-center gap-6 md:gap-12 mb-8">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300" href="/">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300" href="/menu">Menu</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300" href="/experience">Experience</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300" href="/reviews">Reviews</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300" href="/locations">Locations</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300" href="/careers">Careers</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300" href="/privacy">Privacy</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-8 text-center text-sm opacity-50 uppercase">© 2026 ETNA COFFEE. ALL RIGHTS RESERVED.</p>
+</footer>
+<div class="fixed inset-0 z-[100] bg-background/95 backdrop-blur-sm flex items-center justify-center flex-col" id="lightbox">
+<div class="absolute top-0 w-full flex justify-between items-center p-8 z-10">
+<div class="font-label-caps text-label-caps text-on-background" id="lightbox-counter">01 / 05</div>
+<button class="text-on-background hover:text-primary transition-colors" onclick="closeLightbox()">
+<span class="material-symbols-outlined text-3xl">close</span>
+</button>
+</div>
+<div class="relative w-full max-w-5xl px-8 md:px-24 h-[716px] flex items-center justify-center">
+<button class="absolute left-4 md:left-8 text-on-background hover:text-primary transition-colors" onclick="prevImage()">
+<span class="material-symbols-outlined text-4xl">chevron_left</span>
+</button>
+<img alt="Gallery Image Fullscreen" class="max-w-full max-h-full object-contain shadow-2xl" id="lightbox-img" src=""/>
+<button class="absolute right-4 md:right-8 text-on-background hover:text-primary transition-colors" onclick="nextImage()">
+<span class="material-symbols-outlined text-4xl">chevron_right</span>
+</button>
+</div>
+</div>
+<script>
+        const galleryItems = document.querySelectorAll('.gallery-item img');
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxCounter = document.getElementById('lightbox-counter');
+        let currentIndex = 0;
+
+        function openLightbox(index) {
+            currentIndex = index;
+            updateLightboxContent();
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        function updateLightboxContent() {
+            const currentImg = galleryItems[currentIndex];
+            lightboxImg.src = currentImg.src;
+            lightboxImg.alt = currentImg.getAttribute('data-alt') || 'Gallery Image';
+            
+            const displayNum = (currentIndex + 1).toString().padStart(2, '0');
+            const totalNum = galleryItems.length.toString().padStart(2, '0');
+            lightboxCounter.textContent = `${displayNum} / ${totalNum}`;
+        }
+
+        function prevImage() {
+            currentIndex = (currentIndex > 0) ? currentIndex - 1 : galleryItems.length - 1;
+            updateLightboxContent();
+        }
+
+        function nextImage() {
+            currentIndex = (currentIndex < galleryItems.length - 1) ? currentIndex + 1 : 0;
+            updateLightboxContent();
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') prevImage();
+            if (e.key === 'ArrowRight') nextImage();
+        });
+    </script>
+</body></html>
